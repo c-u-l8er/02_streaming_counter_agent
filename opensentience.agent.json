@@ -1,0 +1,20 @@
+{
+  "manifest_version": 1,
+  "id": "com.example.streaming_counter",
+  "name": "Streaming Counter (Example)",
+  "version": "0.1.0",
+  "description": "OpenSentience Agent example: tool streaming + cancellation.",
+  "source": {
+    "git_url": "file:///home/travis/Projects/02_streaming_counter_agent"
+  },
+  "entrypoint": { "type": "mix_task", "value": "opensentience.agent" },
+  "capabilities": ["tools", "streaming", "cancellation"],
+  "permissions": [],
+  "tool_summary": [
+    {
+      "tool_id": "com.example.streaming_counter/count_to",
+      "description": "Count up to N while streaming progress (cancelable).",
+      "side_effects": false
+    }
+  ]
+}
